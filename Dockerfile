@@ -7,7 +7,7 @@
 # Build (local): scripts/build-image.sh      Build (CI): .github/workflows/build.yml
 # The default of UPSTREAM_IMAGE must match upstream.env (CI and build-image.sh always pass it explicitly).
 
-ARG UPSTREAM_IMAGE=mirotalk/p2p@sha256:7535807126eb7fbdc4b28f0a36647557a60c30b09d8617d0ed973a2381f563eb
+ARG UPSTREAM_IMAGE=mirotalk/p2p@sha256:fce85bf3437ece559c62bc87967ce7e3346682567aa7a778bca4d987b5254be2
 
 # ---- vendor: fetch pinned third-party libraries (network only in this stage) -------------------------------
 # Base pinned by digest (tag kept for readability; Dependabot bumps tag and digest together, see .github/dependabot.yml).
